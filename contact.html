@@ -73,9 +73,6 @@
               >
             </li>
           </ul>
-          <a href="#inquiry-form" class="btn btn-accent btn-sm nav-cta">
-            Prepare an Inquiry
-          </a>
         </nav>
       </div>
     </header>
@@ -89,13 +86,15 @@
       </section>
 
       <section class="section">
-        <div class="container contact-grid">
-          <div>
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="muted">
-              Reach out directly by phone or email for availability, directions,
-              or group inquiries.
-            </p>
+        <div class="container">
+          <div class="contact-single">
+            <div class="contact-header">
+              <h2 class="section-title">Get In Touch</h2>
+              <p class="muted">
+                Reach out directly by phone or email for availability,
+                directions, or group inquiries.
+              </p>
+            </div>
 
             <div class="contact-list">
               <div class="contact-item">
@@ -115,7 +114,7 @@
                     <circle cx="12" cy="10" r="3" />
                   </svg>
                 </div>
-                <div>
+                <div class="contact-details">
                   <h3>Address</h3>
                   <p>Brgy. San Isidro, Mahaplag, Leyte, Philippines</p>
                   <div class="inline-actions">
@@ -156,7 +155,7 @@
                     />
                   </svg>
                 </div>
-                <div>
+                <div class="contact-details">
                   <h3>Phone</h3>
                   <p><a href="tel:09624142251">09624142251</a></p>
                   <div class="inline-actions">
@@ -193,7 +192,7 @@
                     <polyline points="22,6 12,13 2,6" />
                   </svg>
                 </div>
-                <div>
+                <div class="contact-details">
                   <h3>Email</h3>
                   <p>
                     <a href="mailto:hannbietravelersinn@gmail.com"
@@ -235,116 +234,16 @@
                     <polyline points="12 6 12 12 16 14" />
                   </svg>
                 </div>
-                <div>
+                <div class="contact-details">
                   <h3>Operating Hours</h3>
                   <p>Open 24 hours, 7 days a week</p>
                 </div>
               </div>
             </div>
           </div>
-
-          <!-- Static Email/SMS Inquiry Composer -->
-          <div class="card form-card">
-            <h2
-              class="section-title"
-              style="font-size: 1.5rem; margin-bottom: 0.25rem"
-            >
-              Prepare an Inquiry
-            </h2>
-            <p class="muted small" style="margin-bottom: 1.25rem">
-              Fill out the details below, then open your email app to send it or
-              copy the message to paste into SMS/chat.
-            </p>
-
-            <form id="inquiry-form" novalidate>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="inq-name" class="form-label">Your Name</label>
-                  <input
-                    id="inq-name"
-                    type="text"
-                    class="form-control"
-                    placeholder="Juan dela Cruz"
-                    required
-                  />
-                </div>
-                <div class="form-group">
-                  <label for="inq-contact" class="form-label"
-                    >Phone or Email</label
-                  >
-                  <input
-                    id="inq-contact"
-                    type="text"
-                    class="form-control"
-                    placeholder="09XX XXX XXXX"
-                    required
-                  />
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="inq-room" class="form-label">Room Type</label>
-                  <select id="inq-room" class="form-control">
-                    <option value="">Any available room</option>
-                    <option value="Standard">Standard (up to 2 guests)</option>
-                    <option value="Deluxe">Deluxe (up to 4 guests)</option>
-                    <option value="Family Suite">
-                      Family Suite (up to 6 guests)
-                    </option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="inq-package" class="form-label"
-                    >Stay Package</label
-                  >
-                  <select id="inq-package" class="form-control">
-                    <option value="Not decided yet">Not decided yet</option>
-                    <option value="4 Hours">4 Hours</option>
-                    <option value="6 Hours">6 Hours</option>
-                    <option value="Overnight (~12 hrs)">
-                      Overnight (~12 hrs)
-                    </option>
-                    <option value="24 Hours">24 Hours</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="inq-date" class="form-label"
-                  >Preferred Date
-                  <span class="muted small">(optional)</span></label
-                >
-                <input id="inq-date" type="date" class="form-control" />
-              </div>
-
-              <div class="form-group">
-                <label for="inq-message" class="form-label">Message</label>
-                <textarea
-                  id="inq-message"
-                  class="form-control"
-                  placeholder="Let us know your preferred time, number of guests, or any questions..."
-                ></textarea>
-              </div>
-
-              <div class="form-actions">
-                <button type="submit" class="btn btn-primary" style="flex: 1">
-                  Open in Email App
-                </button>
-                <button type="button" id="copy-inquiry" class="btn btn-outline">
-                  Copy Message
-                </button>
-              </div>
-              <p class="form-hint">
-                No data is stored on this website — inquiries go directly
-                through your email app or clipboard.
-              </p>
-            </form>
-          </div>
         </div>
       </section>
     </main>
-
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
