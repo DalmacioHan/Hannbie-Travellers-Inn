@@ -1,17 +1,40 @@
-# Hannbie Travellers Inn — Static Website
+# Hannbie Travellers Inn
 
-An informational static website for **Hannbie Travellers Inn** (Brgy. San Isidro, Mahaplag, Leyte, Philippines), converted from PHP/MySQL into pure **HTML, CSS, and JavaScript** for free hosting on **GitHub Pages** — no server, database, login, or admin panel needed.
+*Your home away from home.*
 
-## File Structure
+An informational website for **Hannbie Travellers Inn**, located in Brgy. San Isidro, Mahaplag, Leyte, Philippines. Built to showcase affordable comfort and warm Filipino hospitality, the site lets guests browse rooms, check rates, explore amenities, and get in touch directly—whether they are stopping by for a few hours or staying a full day.
 
-```
-hannbie-travellers-inn-static/
+## Pages
+
+- **Home (`index.html`)** — Hero banner, stay packages, featured rooms, and inn highlights.
+- **Rooms (`rooms.html`)** — All 8 rooms with a rate summary table, interactive filters, and a details modal.
+- **About (`about.html`)** — The inn's story, key stats, amenities, and a photo gallery with a lightbox viewer.
+- **Contact (`contact.html`)** — Address, phone number, email, and 24/7 operating hours with quick actions for directions, calls, SMS, and email.
+
+## Features
+
+- **Responsive Layout** — Adapts cleanly across desktop, tablet, and mobile screens, with a toggleable navigation menu.
+- **Interactive Room & Photo Browsing** — Filter rooms by preference, inspect room details in a modal, and view gallery photos in a full-screen lightbox.
+- **Direct Contact Actions** — One-click links to open Google Maps, call, send an SMS, compose an email, and copy contact details to the clipboard.
+- **Consistent Branding** — Styled with a teal and amber color palette, paired with *Playfair Display* headings and *Inter* body text.
+- **Fast & Lightweight** — Runs purely on static HTML, CSS, and JavaScript with no server or database needed.
+
+## Built With
+
+- **HTML5** — Semantic page structure with accessibility attributes
+- **CSS3** — Responsive layout and custom theming (`css/style.css`)
+- **JavaScript** — Room data, filtering, modals, lightbox, and clipboard/contact helpers (`js/script.js`)
+- **Google Fonts** — *Playfair Display* and *Inter*
+
+## Project Structure
+
+```text
 ├── index.html          # Home page (hero, packages, featured rooms, highlights)
 ├── rooms.html          # All 8 rooms with rate table, filters, and details modal
 ├── about.html          # Story, stats, amenities, and photo gallery with lightbox
-├── contact.html        # Address, phone, email, hours, and email/SMS inquiry helper
+├── contact.html        # Address, phone, email, hours, and quick actions
 ├── css/
-│   └── style.css       # Responsive stylesheet (matching original teal & amber palette)
+│   └── style.css       # Responsive stylesheet (teal & amber palette)
 ├── js/
 │   └── script.js       # Room data, filtering, modals, lightbox, copy/mailto helpers
 ├── images/
@@ -21,38 +44,13 @@ hannbie-travellers-inn-static/
 └── README.md
 ```
 
-## Deploy to GitHub Pages
+## Contact Information
 
-### Option 1: Upload directly in the browser (easiest)
-1. Create a new **public** repository on GitHub (e.g., `hannbie-travellers-inn`).
-2. Inside the repo, click **Add file → Upload files**.
-3. Upload the **contents** of this folder (`index.html`, `rooms.html`, `about.html`, `contact.html`, `css/`, `js/`, `images/`, `README.md`) so `index.html` sits at the root of the repository (not inside a subfolder).
-4. Commit the changes.
-5. Go to **Settings → Pages**.
-6. Under **Build and deployment**, set **Source** to **Deploy from a branch**, pick `main` and `/ (root)`, then click **Save**.
-7. Wait 1–2 minutes and open the live URL GitHub shows (`https://<your-username>.github.io/<repo-name>/`).
+- **Address:** Brgy. San Isidro, Mahaplag, Leyte, Philippines
+- **Phone:** 09624142251
+- **Email:** hannbietravelersinn@gmail.com
+- **Hours:** Open 24 hours, 7 days a week
 
-### Option 2: Using Git
-```bash
-git init
-git add .
-git commit -m "Initial static website"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git push -u origin main
-```
-Then enable **Pages** in **Settings → Pages** (`main`, `/ (root)`).
+---
 
-## Updating Content Later
-- **Rooms, descriptions, capacities, and rates:** Edit the `ROOMS` array at the top of `js/script.js`, and update the summary table in `rooms.html` if prices change.
-- **Phone, email, or address:** Update `INN_INFO` in `js/script.js` and the contact blocks in `contact.html` and each page footer.
-- **Individual room photos:** Place new photos inside `images/` (e.g., `images/room-4.jpg`) and update the matching `image:` path in `js/script.js`.
-- **Name spelling:** The original project files use **Hannbie Travellers Inn**. If you prefer **Hanbie Travellers Inn**, do a find-and-replace across the `.html` and `js/script.js` files.
-
-## What Was Removed
-For static GitHub Pages hosting (and security), all backend/database files were excluded:
-- `admin/` folder
-- `db.php` and `hannbies_db.sql`
-- `login.php`, `logout.php`, `register.php`, `reset_admin.php`
-- `booking.php` (online database reservation flow replaced with direct call/SMS/email inquiry)
-- Duplicate uploaded copies (`uploads/room_1_*.jpg`, `uploads/room_2_*.jpg`, which were byte-identical to `room.jpg`)
+&copy; 2026 Hannbie Travellers Inn. All rights reserved.
